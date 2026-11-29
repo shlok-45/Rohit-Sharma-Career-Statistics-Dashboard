@@ -18,3 +18,7 @@ An interactive sports analytics dashboard built in Power BI to evaluate Rohit Sh
 ## Repository Contents
 * `.pbix` – Interactive Power BI dashboard file
 * `.pdf` – Exported visual report of the dashboard
+
+## Dashboard Preview
+![Page 1](Screenshot%202026-11-30%20035052.png)
+![Page 2](Screenshot%202026-11-30%20035114.png)
